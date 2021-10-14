@@ -1,5 +1,5 @@
 
-# 설정방법
+# HTML 파일
 
 ````
 <!DOCTYPE html>
@@ -27,4 +27,44 @@
     <input>
 </body>
 </html>
+````
+
+# CSS 파일
+````
+a {
+    font-size: 60pt;
+}
+
+a:link{
+  color: red;
+}
+
+a:visited{
+  color: gold;
+}
+
+a,
+p {
+    background-color: green;
+}
+
+p .a2 {
+    font-weight: 900;
+}
+
+input {
+    width: 200px;
+    height: 50px;
+    border-color: hotpink;
+    border-width: 10px;
+    border-radius: 10px;
+    font-size: 30pt;
+}
+
+input:focus{
+  background-color: khaki;
+  outline-color: lightcyan;
+  width: 230px;
+  height: 60px;
+}
 ````
