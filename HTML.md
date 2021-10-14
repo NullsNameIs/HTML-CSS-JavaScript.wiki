@@ -58,3 +58,35 @@ a less than b       a greater than b
 </html>
 ````
 
+# Photo & link
+
+  *  상대경로(.html 기준) : 801호 어디? 옆강의장  <------>  절대경로() : 서울 종로 코어빌딩 8층 801호
+
+  *   .. : 한단계 위 폴더
+  *   . : 현재 폴더
+  *   / : 거기에
+
+````
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMTA5MjJfMTcy%2FMDAxNjMyMjkyODY1NzA0.O-EH24LD6tV7-ibkB5Kazj8gGzbYEq8eVNH-8DPFIo4g.caBJQ5Ff33ZORbA1eM_tgrw5TS-25lVbIbARuE5rPIAg.JPEG.tjsghkfjq%2FIMG_5503.JPG&type=sc960_832" alt="">
+    <img title="귀요미" alt="고양이" src="../주디.jpg" width="300px">
+    <img src="" width="300px">
+
+<!-- .mp4 -->
+<video autoplay controls loop src="../Waves - 70796.mp4"></video>
+
+<!-- 그림 외 나머지 embed로
+비디오도 됨, pdf -->
+<embed src="../Waves - 70796.mp4" type="">
+</body>
+</html>
+````
+
