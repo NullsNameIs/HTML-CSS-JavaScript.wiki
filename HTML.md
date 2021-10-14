@@ -58,7 +58,7 @@ a less than b       a greater than b
 </html>
 ````
 
-# Photo & link
+# 경로
 
   *  상대경로(.html 기준) : 801호 어디? 옆강의장  <------>  절대경로() : 서울 종로 코어빌딩 8층 801호
 
@@ -90,3 +90,53 @@ a less than b       a greater than b
 </html>
 ````
 
+# 이동 link 
+
+    
+*     naver로 이동 = Http://www.naver.com/index.html 파일을 연것 (생략됐을뿐)
+
+*     HTTP(Hyper Text Transfer Protocol) 텍스트 기반의 통신 규약으로 인터넷에서 데이터 주고받을수있는 프로토콜, 파일 열기O
+
+*     브라우저가 열수잇으면 열어줌 못열면다운로드
+
+*     a 태그 : GET방식 요청 
+
+````
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <a href="http://www.naver.com" target="_blank" title="네이버!!">네이버로</a>
+<hr>
+<a href="http://daum.net">다음으로</a><br>
+<a href="../주디.jpg">그 사진</a><br>
+<a href="HTML02.html">아까 작업한 2번파일</a>
+<a href="json-simple-1.1.1.jar">JSON</a>
+<hr>
+<a href="#asd"> <h2> ㅋㅅㅋ로 이동</a>
+ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
+ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
+ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
+ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
+ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
+ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
+ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
+ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
+<a name="asd"> <h2> ㅋㅅㅋ </h2>     </a>
+ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
+ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
+ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
+ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
+ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
+ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
+ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
+ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
+<a href="#top">맨위로</a>
+</body>
+</html>
+````
