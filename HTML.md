@@ -93,13 +93,10 @@ a less than b       a greater than b
 # 이동 link 
 
     
-*     naver로 이동 = Http://www.naver.com/index.html 파일을 연것 (생략됐을뿐)
-
-*     HTTP(Hyper Text Transfer Protocol) 텍스트 기반의 통신 규약으로 인터넷에서 데이터 주고받을수있는 프로토콜, 파일 열기O
-
-*     브라우저가 열수잇으면 열어줌 못열면다운로드
-
-*     a 태그 : GET방식 요청 
+* naver로 이동 = Http://www.naver.com/index.html 파일을 연것 (생략됐을뿐)
+* HTTP(Hyper Text Transfer Protocol) 텍스트 기반의 통신 규약으로 인터넷에서 데이터 주고받을수있는 프로토콜, 파일 열기O
+* 브라우저가 열수잇으면 열어줌 못열면다운로드
+* a 태그 : GET방식 요청 
 
 ````
 <!DOCTYPE html>
@@ -118,7 +115,8 @@ a less than b       a greater than b
 <a href="HTML02.html">아까 작업한 2번파일</a>
 <a href="json-simple-1.1.1.jar">JSON</a>
 <hr>
-<a href="#asd"> <h2> ㅋㅅㅋ로 이동</a>
+
+<a href="#asd"> <h2> ㅋㅅㅋ로 이동</a> 
 ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
 ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
 ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
@@ -128,6 +126,7 @@ a less than b       a greater than b
 ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
 ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
 <a name="asd"> <h2> ㅋㅅㅋ </h2>     </a>
+
 ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
 ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
 ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>ㅎㅎㅎ<br>
